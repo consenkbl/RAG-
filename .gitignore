@@ -1,0 +1,31 @@
+# ===== 环境与配置 =====
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ===== 敏感信息（禁止提交）=====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== 运行时生成 =====
+logs/
+*.log
+knowledge/temp_data/
+knowledge/test/
+knowledge/processor/import_process/import_temp_dir/
+
+# ===== 文档与本地资料 =====
+docs/
+docs1/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini

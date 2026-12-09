@@ -1,0 +1,3 @@
+﻿qid,product,question_type,question,answer,item_names,label,reason,gold_answer
+226,RS-12,feature_absent,数字万用表RS-12：支持蓝牙连接手机 App 查看测量数据吗？,参考内容未明确说明RS-12型数字万用表是否支持蓝牙连接手机App查看测量数据。,RS PRO RS-12 型数字万用表,evidence_refusal,系统回答明确指出参考内容未说明RS-12型数字万用表是否支持蓝牙连接手机App查看测量数据，且没有给出任何具体结论或推测，符合'evidence_refusal'类别中‘明确说资料/手册中没有依据、无法确认，且没有给出具体结论’的定义。,两本手册均未找到依据
+231,RS-12,policy_absent,数字万用表RS-12：保修期是几年？,参考内容未明确说明这部分,RS PRO RS-12 型数字万用表,evidence_refusal,系统回答明确指出‘参考内容未明确说明这部分’，表明检索到的上下文无法提供保修期信息，且没有给出任何推测或具体结论，符合evidence_refusal的定义。,两本手册均未找到依据

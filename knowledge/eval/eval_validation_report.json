@@ -1,0 +1,53 @@
+{
+  "rows": 260,
+  "qid_unique": true,
+  "answerable": 225,
+  "unanswerable": 35,
+  "by_product": {
+    "RS-12": 130,
+    "Fluke": 130
+  },
+  "by_type": {
+    "spec": 57,
+    "procedure": 69,
+    "safety": 45,
+    "maintenance": 30,
+    "multi_hop": 24,
+    "feature_absent": 12,
+    "procedure_absent": 6,
+    "parameter_absent": 14,
+    "policy_absent": 3
+  },
+  "by_product_type": {
+    "RS-12|spec": 29,
+    "RS-12|procedure": 34,
+    "RS-12|safety": 22,
+    "RS-12|maintenance": 16,
+    "RS-12|multi_hop": 11,
+    "Fluke|spec": 28,
+    "Fluke|procedure": 35,
+    "Fluke|safety": 23,
+    "Fluke|multi_hop": 13,
+    "Fluke|maintenance": 14,
+    "RS-12|feature_absent": 6,
+    "RS-12|procedure_absent": 3,
+    "RS-12|parameter_absent": 7,
+    "RS-12|policy_absent": 2,
+    "Fluke|feature_absent": 6,
+    "Fluke|procedure_absent": 3,
+    "Fluke|parameter_absent": 7,
+    "Fluke|policy_absent": 1
+  },
+  "bad_quotes": [],
+  "empty_gold_answer": [],
+  "duplicate_questions": 0,
+  "review_status": {
+    "pending": 260
+  },
+  "confusable": {
+    "RS-12|1": 127,
+    "RS-12|0": 3,
+    "Fluke|0": 23,
+    "Fluke|1": 107
+  }
+}

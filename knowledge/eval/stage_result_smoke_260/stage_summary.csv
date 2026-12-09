@@ -1,0 +1,7 @@
+﻿stage,filter_mode,k,queries,queries_with_hits,answerable_queries,evidence_recall,total_hits,cross_chunks,cross_chunk_rate,cross_queries,cross_query_rate
+dense,gold,5,3,3,3,1.0,15,0,0.0,0,0.0
+hybrid,gold,5,3,3,3,0.6667,15,0,0.0,0,0.0
+hyde,gold,5,3,3,3,1.0,15,0,0.0,0,0.0
+kg,gold,5,3,3,3,0.3333,15,0,0.0,0,0.0
+rerank,gold,5,3,3,3,1.0,15,0,0.0,0,0.0
+rrf,gold,5,3,3,3,0.6667,15,0,0.0,0,0.0

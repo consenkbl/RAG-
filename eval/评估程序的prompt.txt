@@ -1,0 +1,12 @@
+请帮我生成一个基于ragas 的RAG的评估程序 
+要求：
+  1  读取eval\qa.csv 的问题（question）和答案（ground_truth） 进行评估
+  2  使用ragas框架进行评估，评估参数： 1  faithfulness  2  Answer Relevancy   3 Context Precision   4 Context Recall 5 Answer Correctness 
+  3   评估结果保存在eval\qa_result.csv 中 ,包含以下列：
+    question , context , Answer ,  ground_truth   faithfulness  ， Answer Relevancy  , Context Precision ,  Context Recall ,  Answer Correctness
+    其中 context 从流程中state 中rerank_result 中获取 
+         answer 为流程输出的最终答案 
+  4   评估中使用的llm和 embedding 可以直接使用项目的工具函数
+  5   要求有详细的注解  每个函数有函数说明   核心的步骤函数要以 step_1_xxx 、step_2_xx 为前缀开头 
+  6   限制： 不要修改原有的代码
+  7   程序名称 eval.py 保存在eval目录下

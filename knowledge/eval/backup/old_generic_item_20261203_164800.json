@@ -1,0 +1,2386 @@
+{
+  "target_item_name": "数字万用表",
+  "backup_time": "20261203_164800",
+  "counts": {
+    "kb_chunks_v2": 26,
+    "kb_item_names_v2": 1,
+    "kb_graph_entity_names_v2": 308
+  },
+  "data": {
+    "kb_chunks_v2": [
+      {
+        "chunk_id": 470751309690732183,
+        "item_name": "数字万用表",
+        "title": "万用表的使用",
+        "parent_title": "万用表的使用",
+        "file_title": "万用表的使用",
+        "content": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/81735c16d6175e1dd624407b3448d8bf2039d8e22b1f9cc3941e533706a070a9.jpg)\n\nCE\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/f179d9399297a15b5d4e764602734c25302eec0b528b231f0e455ca9c76dce0b.jpg)\n"
+      },
+      {
+        "chunk_id": 470751309690732184,
+        "item_name": "数字万用表",
+        "title": "## 安全手册",
+        "parent_title": "## 安全手册",
+        "file_title": "万用表的使用",
+        "content": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan=1>最大输入</td></tr><tr><td rowspan=1 colspan=1>交/直流电压</td><td rowspan=1 colspan=1>直流/交流电压600V</td></tr><tr><td rowspan=1 colspan=1>直流/交流电压</td><td rowspan=1 colspan=1>直流/交流电压600V, 200Vrms 用于200mV量程</td></tr><tr><td rowspan=1 colspan=1>mA直流</td><td rowspan=1 colspan=1>200mA 250V快速熔断保险丝</td></tr><tr><td rowspan=1 colspan=1>A DC</td><td rowspan=1 colspan=1>10A 250V 快速熔断保险丝(最多每15分钟，需时30秒)</td></tr><tr><td rowspan=1 colspan=1>电阻,短路测试</td><td rowspan=1 colspan=1>250Vrms, 最多15秒</td></tr></table>\n\n2. 在测量高压电路时，请严格注意个人及设备的安全防护措施。\n\n3. 若负极端口（COM）电压超出500V以上接地电压，请勿进行电压测试。\n\n4. 若功能开关置于电流，电阻或二极管位置时，请勿将表笔与电路相连接，否则会损坏仪表。\n\n5. 进行电阻或二极管测试时，应把电容放电并断开电源。\n\n6. 打开后盖，更换保险丝或电池之前，请关闭电源并取下表笔。\n\n7. 请勿使用仪表，直到电池盖和保险丝盖装好，螺丝拧紧。\n"
+      },
+      {
+        "chunk_id": 470751309690732185,
+        "item_name": "数字万用表",
+        "title": "## 安全标识-1- 1",
+        "parent_title": "## 安全标识",
+        "file_title": "万用表的使用",
+        "content": "## 安全标识-1- 1\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6ed1c2d2c192fe7422f77d0eb13133a4f4b01ea3e738ce2017bc5df75185e1a0.jpg)\n\n表明此操作须参照说明书进行。\n\nWARNING 表明此处可能出现危险电压，请避开以免导致死亡或严重伤害。\n\nCAUTION 表明此处可能出现危险电压，请避开以免导致仪表的损坏。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/4033d9da04e1ffceb8382efdf1c281a8fbddf7ebe238b3aa131ff2f0c43fbeb0.jpg)\n\n请勿连接到500VAC或VDC的电路上。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/2219ca75130874ec766983013be86c7afd233a4a1b3a5188990261156f1f2cc5.jpg)"
+      },
+      {
+        "chunk_id": 470751309690732186,
+        "item_name": "数字万用表",
+        "title": "## 安全标识-2- 2",
+        "parent_title": "## 安全标识",
+        "file_title": "万用表的使用",
+        "content": "## 安全标识-2- 2\n\n表明此端口可能出现危险电压。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6b7cc68242e90cec872c128c48320467c4ea101b9973420a5a2a2c46c1a7d489.jpg)\n\n双绝缘保护。"
+      },
+      {
+        "chunk_id": 470751309690732187,
+        "item_name": "数字万用表",
+        "title": "## 控制与端口",
+        "parent_title": "## 控制与端口",
+        "file_title": "万用表的使用",
+        "content": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)\n"
+      },
+      {
+        "chunk_id": 470751309690732188,
+        "item_name": "数字万用表",
+        "title": "## 功能符号指示",
+        "parent_title": "## 功能符号指示",
+        "file_title": "万用表的使用",
+        "content": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo (电阻范围)\n\nVDC 直流电压\n\nVAC 交流电流\n\nADC 直流电流\n\nBAT 电池电量不足指示\n"
+      },
+      {
+        "chunk_id": 470751309690732189,
+        "item_name": "数字万用表",
+        "title": "## 规格-1- 1",
+        "parent_title": "## 规格",
+        "file_title": "万用表的使用",
+        "content": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为200V，分辨率为0.1V，精确度为± (0.8% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为600V，分辨率为1V，精确度为± (0.8% reading + 2 digits)。\n- 【交流电压】(对应功能)：量程为200V，分辨率为0.1V，精确度为± (1.2% reading + 10 digits50/60Hz)。\n- 【交流电压】(对应功能)：量程为600V，分辨率为1V，精确度为± (1.2% reading + 10 digits50/60Hz)。"
+      },
+      {
+        "chunk_id": 470751309690732190,
+        "item_name": "数字万用表",
+        "title": "## 规格-2- 2",
+        "parent_title": "## 规格",
+        "file_title": "万用表的使用",
+        "content": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为10A，分辨率为10mA，精确度为± (2.0% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为200Ω，分辨率为0.1Ω，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000Ω，分辨率为1Ω，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为20kΩ，分辨率为0.01kΩ，精确度为± (0.8% reading + 2 digits)。"
+      },
+      {
+        "chunk_id": 470751309690732191,
+        "item_name": "数字万用表",
+        "title": "## 规格-3- 3",
+        "parent_title": "## 规格",
+        "file_title": "万用表的使用",
+        "content": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为1.5V，分辨率为1mV，精确度为± (1.0% reading + 2 digits)。"
+      },
+      {
+        "chunk_id": 470751309690732192,
+        "item_name": "数字万用表",
+        "title": "## 规格-4- 4",
+        "parent_title": "## 规格",
+        "file_title": "万用表的使用",
+        "content": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "chunk_id": 470751309690732193,
+        "item_name": "数字万用表",
+        "title": "## 技术指标说明",
+        "parent_title": "## 技术指标说明",
+        "file_title": "万用表的使用",
+        "content": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);负极显示(-)\n\n测量率 正常情况下每秒2次\n\n低电池提示 电池电压不足时，显示BAT符号\n\n电池 一粒9V (NEDA 1604) 电池\n\n保险丝 mA, µA 量程;0.2A/250V 快速熔断保险丝，A 档量程10A/250V快速熔断保险丝\n\n操作环境 32°F～122°F (0°C～50°C)\n\n储存温度 -4°F～140°F (-20°C～60°C)\n\n相对湿度 <70% 操作, <80% 储存\n\n室内使用,最高海拔 7000英尺(2000米)\n\n重量 255g\n\n尺寸 150mm x 70mm x 48mm\n\n安全认证 室内使用，符合过电压类别II\n\n污染级别 2\n"
+      },
+      {
+        "chunk_id": 470751309690732194,
+        "item_name": "数字万用表",
+        "title": "## 电池安装",
+        "parent_title": "## 电池安装",
+        "file_title": "万用表的使用",
+        "content": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。\n"
+      },
+      {
+        "chunk_id": 470751309690732195,
+        "item_name": "数字万用表",
+        "title": "## 操作指导",
+        "parent_title": "## 操作指导",
+        "file_title": "万用表的使用",
+        "content": "## 操作指导\n\n"
+      },
+      {
+        "chunk_id": 470751309690732196,
+        "item_name": "数字万用表",
+        "title": "## 数值保持按键HOLD",
+        "parent_title": "## 数值保持按键HOLD",
+        "file_title": "万用表的使用",
+        "content": "## 数值保持按键HOLD\n\n\n保持键允许仪表固定测量值以供参考：\n\n1. 按下“HOLD”键保持读数， 同时出现“HOLD”字符\n\n2. 再次按下“DATA HOLD”键 切换至正常操作\n"
+      },
+      {
+        "chunk_id": 470751309690732197,
+        "item_name": "数字万用表",
+        "title": "## 背光灯键（BACKLIGHT）",
+        "parent_title": "## 背光灯键（BACKLIGHT）",
+        "file_title": "万用表的使用",
+        "content": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏度所致。若接通电路，可读到稳定准确的数值。\n"
+      },
+      {
+        "chunk_id": 470751309690732198,
+        "item_name": "数字万用表",
+        "title": "## 测量非接触交流电压",
+        "parent_title": "## 测量非接触交流电压",
+        "file_title": "万用表的使用",
+        "content": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬间闪烁，这属于正常现象。\n"
+      },
+      {
+        "chunk_id": 470751309690732199,
+        "item_name": "数字万用表",
+        "title": "## 直流电压测量",
+        "parent_title": "## 直流电压测量",
+        "file_title": "万用表的使用",
+        "content": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。\n"
+      },
+      {
+        "chunk_id": 470751309690732200,
+        "item_name": "数字万用表",
+        "title": "## 交流电压测量",
+        "parent_title": "## 交流电压测量",
+        "file_title": "万用表的使用",
+        "content": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b209829d15820d5bbe76bbc98e1bf9eddc58bd9c983fc710cb2747d341b.jpg)\n\n1. 将功能转盘置于V AC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值和(AC,V等)符号。\n\n在显示屏上读取电压数据。不断重调功能转盘至低交流电压档位获得高分辨率读数。读数由精确的小数点和数值表示。\n"
+      },
+      {
+        "chunk_id": 470751309690732201,
+        "item_name": "数字万用表",
+        "title": "## 直流电流测量-1- 1",
+        "parent_title": "## 直流电流测量",
+        "file_title": "万用表的使用",
+        "content": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2. 测量直流200mA 以下的电流,将功能转盘置于最高DC mA档位，并将红色表笔插入mA端口。\n\n3. 测量直流10A时,将功能转盘置于10A档位，并将红色表笔(10A)端口。\n\n4. 断开被测电路的电源。在你想测量电流的位置打开电路绝缘层。\n\n5. 将黑色表笔接触被测电路的负极，红色表笔接触被测电路正极。\n\n6. 接通电源。\n\n7. 在显示屏上读取读数。进行mA DC测量时,不断重调功能转盘至低mA DC档位获得高分辨率读数.读数由精确的小数点和数值表示。"
+      },
+      {
+        "chunk_id": 470751309690732202,
+        "item_name": "数字万用表",
+        "title": "## 直流电流测量-2- 2",
+        "parent_title": "## 直流电流测量",
+        "file_title": "万用表的使用",
+        "content": "## 直流电流测量-2- 2\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/950918b0a12b239de83d45093fa5e6258bfa3d33848f927ecf0993f3210bf3d9.jpg)"
+      },
+      {
+        "chunk_id": 470751309690732203,
+        "item_name": "数字万用表",
+        "title": "## 电阻测量",
+        "parent_title": "## 电阻测量",
+        "file_title": "万用表的使用",
+        "content": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点和数值表示。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/dfbcdd205c8748df2005169dfc3c1b55f16dfe3a15024197c9d1a6b0064a9d6e.jpg)\n"
+      },
+      {
+        "chunk_id": 470751309690732204,
+        "item_name": "数字万用表",
+        "title": "## 短路蜂鸣测试",
+        "parent_title": "## 短路蜂鸣测试",
+        "file_title": "万用表的使用",
+        "content": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。\n"
+      },
+      {
+        "chunk_id": 470751309690732205,
+        "item_name": "数字万用表",
+        "title": "## 二极管测试",
+        "parent_title": "## 二极管测试",
+        "file_title": "万用表的使用",
+        "content": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。\n"
+      },
+      {
+        "chunk_id": 470751309690732206,
+        "item_name": "数字万用表",
+        "title": "## 电池测试",
+        "parent_title": "## 电池测试",
+        "file_title": "万用表的使用",
+        "content": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan=1 colspan=1>较弱</td><td rowspan=1 colspan=1>坏的</td></tr><tr><td rowspan=1 colspan=1>9V 电池：</td><td rowspan=1 colspan=1>&gt;8.2V</td><td rowspan=1 colspan=1>7.2 至 8.2V</td><td rowspan=1 colspan=1>&lt;7.2V</td></tr><tr><td rowspan=1 colspan=1>1.5V 电池：</td><td rowspan=1 colspan=1>&gt;1.35V</td><td rowspan=1 colspan=1>1.22 至 1.35V</td><td rowspan=1 colspan=1>&lt;1.22V</td></tr></table>\n"
+      },
+      {
+        "chunk_id": 470751309690732207,
+        "item_name": "数字万用表",
+        "title": "## 更换电池",
+        "parent_title": "## 更换电池",
+        "file_title": "万用表的使用",
+        "content": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n"
+      },
+      {
+        "chunk_id": 470751309690732208,
+        "item_name": "数字万用表",
+        "title": "## 更换保险丝",
+        "parent_title": "## 更换保险丝",
+        "file_title": "万用表的使用",
+        "content": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告: 为防触电，在保险盖盖紧前请勿操作仪表。"
+      }
+    ],
+    "kb_item_names_v2": [
+      {
+        "pk": "470751309690732181",
+        "file_title": "万用表的使用",
+        "item_name": "数字万用表"
+      }
+    ],
+    "kb_graph_entity_names_v2": [
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732209,
+        "entity_name": "万用表",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732210,
+        "entity_name": "数字万用表",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732211,
+        "entity_name": "使用说明书",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732212,
+        "entity_name": "RS-12",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732213,
+        "entity_name": "编号: 123-1939",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732214,
+        "entity_name": "CE",
+        "source_chunk_id": "470751309690732183",
+        "context": "万用表的使用\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d329d008ba12d6f5eed073b52a378a6829cb4c1baef85b0d77934fa902bbb7fd.jpg)\n\n使用说明书\n\nRS-12\n\n编号: 123-1939\n\n数字万用表\n\n![图片描述](http://localhost:9000/k"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732215,
+        "entity_name": "安全标识",
+        "source_chunk_id": "470751309690732185",
+        "context": "## 安全标识-1- 1\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6ed1c2d2c192fe7422f77d0eb13133a4f4b01ea3e738ce2017bc5df75185e1a0.jpg)\n\n表明此操作须参照说明书进行。\n\nWARNING 表明此处可能出现危险电压，请避开以免导致死亡或严重伤害。\n\nCAUTIO"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732216,
+        "entity_name": "警告-危险电压-防死亡或严重伤",
+        "source_chunk_id": "470751309690732185",
+        "context": "## 安全标识-1- 1\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6ed1c2d2c192fe7422f77d0eb13133a4f4b01ea3e738ce2017bc5df75185e1a0.jpg)\n\n表明此操作须参照说明书进行。\n\nWARNING 表明此处可能出现危险电压，请避开以免导致死亡或严重伤害。\n\nCAUTIO"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732217,
+        "entity_name": "注意-危险电压-防仪表损坏",
+        "source_chunk_id": "470751309690732185",
+        "context": "## 安全标识-1- 1\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6ed1c2d2c192fe7422f77d0eb13133a4f4b01ea3e738ce2017bc5df75185e1a0.jpg)\n\n表明此操作须参照说明书进行。\n\nWARNING 表明此处可能出现危险电压，请避开以免导致死亡或严重伤害。\n\nCAUTIO"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732218,
+        "entity_name": "禁止连接500VAC/VDC电",
+        "source_chunk_id": "470751309690732185",
+        "context": "## 安全标识-1- 1\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6ed1c2d2c192fe7422f77d0eb13133a4f4b01ea3e738ce2017bc5df75185e1a0.jpg)\n\n表明此操作须参照说明书进行。\n\nWARNING 表明此处可能出现危险电压，请避开以免导致死亡或严重伤害。\n\nCAUTIO"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732219,
+        "entity_name": "危险电压标识",
+        "source_chunk_id": "470751309690732186",
+        "context": "## 安全标识-2- 2\n\n表明此端口可能出现危险电压。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6b7cc68242e90cec872c128c48320467c4ea101b9973420a5a2a2c46c1a7d489.jpg)\n\n双绝缘保护。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732220,
+        "entity_name": "双绝缘保护",
+        "source_chunk_id": "470751309690732186",
+        "context": "## 安全标识-2- 2\n\n表明此端口可能出现危险电压。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/6b7cc68242e90cec872c128c48320467c4ea101b9973420a5a2a2c46c1a7d489.jpg)\n\n双绝缘保护。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732221,
+        "entity_name": "LCD液晶显示",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732222,
+        "entity_name": "功能选择转盘",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732223,
+        "entity_name": "10A端口",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732224,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732225,
+        "entity_name": "正极端口",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732226,
+        "entity_name": "数据保持按键",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732227,
+        "entity_name": "背光按键",
+        "source_chunk_id": "470751309690732187",
+        "context": "## 控制与端口\n\n\n1.LCD液晶显示\n\n2.功能选择转盘\n\n3.10A端口\n\n4.COM端口\n\n5.正极端口\n\n6.数据保持按键\n\n7.背光按键\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/d6946861c4592804bd8d7e75b58029565712d4dc58f855e374bf0fcf370c91dd.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732228,
+        "entity_name": "蜂鸣指示",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732229,
+        "entity_name": "二极管测试",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732230,
+        "entity_name": "电流范围",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732231,
+        "entity_name": "电压范围",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732232,
+        "entity_name": "电阻范围",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732233,
+        "entity_name": "直流电压",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732234,
+        "entity_name": "交流电流",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732235,
+        "entity_name": "直流电流",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732236,
+        "entity_name": "电池电量不足",
+        "source_chunk_id": "470751309690732188",
+        "context": "## 功能符号指示\n\n\n•))) 蜂鸣指示\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/e92ffd955b1ca1fd14290da681a763771c958cbcf0a73a332107f471f96c29b2.jpg)\n\n二极管测试指示\n\nµ micro (电流范围)\n\nm milli ( 电压/电流范围)\n\nk kilo"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732237,
+        "entity_name": "直流电压",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732238,
+        "entity_name": "交流电压",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732239,
+        "entity_name": "200mV量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732240,
+        "entity_name": "2000mV量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732241,
+        "entity_name": "20V量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732242,
+        "entity_name": "200V量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732243,
+        "entity_name": "600V量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732244,
+        "entity_name": "200V交流量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732245,
+        "entity_name": "600V交流量程",
+        "source_chunk_id": "470751309690732189",
+        "context": "## 规格-1- 1\n\n- 【直流电压】(对应功能)：量程为200mV，分辨率为0.1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为2000mV，分辨率为1mV，精确度为± (0.5% reading + 2 digits)。\n- 【直流电压】(对应功能)：量程为20V，分辨率为0.01V，精确度为± (0.5% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732246,
+        "entity_name": "电阻测量",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732247,
+        "entity_name": "电池电压测量",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732248,
+        "entity_name": "200kΩ量程",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732249,
+        "entity_name": "2000kΩ量程",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732250,
+        "entity_name": "9V量程",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732251,
+        "entity_name": "1.5V量程",
+        "source_chunk_id": "470751309690732191",
+        "context": "## 规格-3- 3\n\n- 【电阻】(对应功能)：量程为200kΩ，分辨率为0.1kΩ，精确度为± (0.8% reading + 2 digits)。\n- 【电阻】(对应功能)：量程为2000kΩ，分辨率为1kΩ，精确度为± (1.0% reading + 2 digits)。\n- 【电池】(对应功能)：量程为9V，分辨率为10mV，精确度为± (1.0% reading + 2 digits)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732252,
+        "entity_name": "直流电流测量",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732253,
+        "entity_name": "电阻测量",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732254,
+        "entity_name": "200μA量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732255,
+        "entity_name": "20mA量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732256,
+        "entity_name": "200mA量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732257,
+        "entity_name": "10A量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732258,
+        "entity_name": "200Ω量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732259,
+        "entity_name": "2000Ω量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732260,
+        "entity_name": "20kΩ量程",
+        "source_chunk_id": "470751309690732190",
+        "context": "## 规格-2- 2\n\n- 【直流电流】(对应功能)：量程为2000μA，分辨率为1μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为20mA，分辨率为10μA，精确度为± (1.0% reading + 2 digits)。\n- 【直流电流】(对应功能)：量程为200mA，分辨率为100μA，精确度为± (1.2% reading + 2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732261,
+        "entity_name": "精确度规格",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732262,
+        "entity_name": "警告-环境条件-温度湿度要求",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732263,
+        "entity_name": "测量电路",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732264,
+        "entity_name": "数位转换器条码",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732265,
+        "entity_name": "温度范围",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732266,
+        "entity_name": "湿度限制",
+        "source_chunk_id": "470751309690732192",
+        "context": "## 规格-4- 4\n\n注意: 精确度规格由两种因素组成。  \n● (% reading) –测量电路的精确度。  \n● (+ digits) –数位转换器条码的精确度。  \n注意: 精确度在65°F 至 83°F (18°C 至 28°C)，湿度低于75%RH时得出。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732267,
+        "entity_name": "安全使用",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732268,
+        "entity_name": "警告-超量程-禁止超出量程范围",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732269,
+        "entity_name": "警告-高压测量-注意防护",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732270,
+        "entity_name": "警告-负极电压过高-禁止测试",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732271,
+        "entity_name": "警告-功能开关错误-禁止连接",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732272,
+        "entity_name": "警告-未放电-禁止测试",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732273,
+        "entity_name": "警告-更换前-关闭电源",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732274,
+        "entity_name": "警告-未装好-禁止使用",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732275,
+        "entity_name": "交/直流电压",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732276,
+        "entity_name": "mA直流",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732277,
+        "entity_name": "A DC",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732278,
+        "entity_name": "电阻,短路测试",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732279,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732280,
+        "entity_name": "保险丝",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732281,
+        "entity_name": "电池",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732282,
+        "entity_name": "步骤1-关闭电源",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732283,
+        "entity_name": "步骤2-取下表笔",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732284,
+        "entity_name": "步骤3-装好盖子",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732285,
+        "entity_name": "步骤4-拧紧螺丝",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732286,
+        "entity_name": "600V",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732287,
+        "entity_name": "200Vrms",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732288,
+        "entity_name": "200mA",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732289,
+        "entity_name": "10A",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732290,
+        "entity_name": "250V",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732291,
+        "entity_name": "250Vrms",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732292,
+        "entity_name": "15秒",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732293,
+        "entity_name": "500V",
+        "source_chunk_id": "470751309690732184",
+        "context": "## 安全手册\n\n\n为了您的安全，请在使用本仪表之前仔细阅读该手册:\n\n使用本表时，请勿将输入的测量值超出其所允许的量程范围。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>输入量程</td></tr><tr><td rowspan=1 colspan=1>功能</td><td rowspan=1 colspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732294,
+        "entity_name": "电池安装",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732295,
+        "entity_name": "电池",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732296,
+        "entity_name": "电池后盖",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732297,
+        "entity_name": "步骤1-安装电池",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732298,
+        "entity_name": "步骤2-盖上后盖",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732299,
+        "entity_name": "警告-安装前-断开电源",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732300,
+        "entity_name": "螺丝刀",
+        "source_chunk_id": "470751309690732195",
+        "context": "## 操作指导"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732301,
+        "entity_name": "数值保持",
+        "source_chunk_id": "470751309690732196",
+        "context": "## 数值保持按键HOLD\n\n\n保持键允许仪表固定测量值以供参考：\n\n1. 按下“HOLD”键保持读数， 同时出现“HOLD”字符\n\n2. 再次按下“DATA HOLD”键 切换至正常操作"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732302,
+        "entity_name": "HOLD键",
+        "source_chunk_id": "470751309690732196",
+        "context": "## 数值保持按键HOLD\n\n\n保持键允许仪表固定测量值以供参考：\n\n1. 按下“HOLD”键保持读数， 同时出现“HOLD”字符\n\n2. 再次按下“DATA HOLD”键 切换至正常操作"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732303,
+        "entity_name": "步骤1-按下HOLD键",
+        "source_chunk_id": "470751309690732196",
+        "context": "## 数值保持按键HOLD\n\n\n保持键允许仪表固定测量值以供参考：\n\n1. 按下“HOLD”键保持读数， 同时出现“HOLD”字符\n\n2. 再次按下“DATA HOLD”键 切换至正常操作"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732304,
+        "entity_name": "步骤2-再次按下HOLD键",
+        "source_chunk_id": "470751309690732196",
+        "context": "## 数值保持按键HOLD\n\n\n保持键允许仪表固定测量值以供参考：\n\n1. 按下“HOLD”键保持读数， 同时出现“HOLD”字符\n\n2. 再次按下“DATA HOLD”键 切换至正常操作"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732305,
+        "entity_name": "电池安装",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732306,
+        "entity_name": "警告-电池安装前-防触电",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732307,
+        "entity_name": "警告-安装前-防触电",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732308,
+        "entity_name": "螺丝刀",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732309,
+        "entity_name": "电池后盖",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732310,
+        "entity_name": "螺母",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732311,
+        "entity_name": "电池",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732312,
+        "entity_name": "螺丝钉",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732313,
+        "entity_name": "表笔",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732314,
+        "entity_name": "步骤1-断开表笔",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732315,
+        "entity_name": "步骤2-拧开螺母",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732316,
+        "entity_name": "步骤3-安装电池",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732317,
+        "entity_name": "步骤4-盖上并拧紧",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732318,
+        "entity_name": "保险丝完好",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732319,
+        "entity_name": "电池位置正确",
+        "source_chunk_id": "470751309690732194",
+        "context": "## 电池安装\n\n\n警告: 为防触电, 打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 把表笔与仪表断开。\n\n2. 用螺丝刀拧开电池后盖上的螺母。\n\n3. 正确安装电池，正负极应一致。\n\n4. 盖上电池后盖并拧紧螺丝钉。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。\n\n注意: 若仪表出现工作不正常，请检测保险丝和电池是否完好以及是否放在正确的位置。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732320,
+        "entity_name": "背光灯控制",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732321,
+        "entity_name": "步骤1-开启背光灯",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732322,
+        "entity_name": "步骤2-关闭背光灯",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732323,
+        "entity_name": "警告-操作时-小心触电",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732324,
+        "entity_name": "节省电池",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732325,
+        "entity_name": "步骤1-调至OFF档",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732326,
+        "entity_name": "测量超限",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732327,
+        "entity_name": "步骤1-改选更高档",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732328,
+        "entity_name": "不稳定数值",
+        "source_chunk_id": "470751309690732197",
+        "context": "## 背光灯键（BACKLIGHT）\n\n\n1. 按下背光灯键开启背光灯。\n\n2. 再次按背光灯键关闭背光灯。\n\n警告：小心触电，高压电流十分危险，应小心操作。\n\n1. 为了节省电池损耗，使用后请将旋钮调至“OFF”档。\n\n2. 若测量过程中显示屏出现“OL”，表明测量值超出所选档位，应改选更高档。\n\n注意:在某些低交直流电压档位内，若表笔与被测物断开，显示屏将出现任意不稳定数值。该现象由高输入灵敏"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732329,
+        "entity_name": "测量非接触交流电压",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732330,
+        "entity_name": "警告-使用前-防电击",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732331,
+        "entity_name": "探头",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732332,
+        "entity_name": "火线",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732333,
+        "entity_name": "零线",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732334,
+        "entity_name": "指示灯",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732335,
+        "entity_name": "步骤1-靠近或插入火线插座孔",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732336,
+        "entity_name": "步骤2-检测指示灯状态",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732337,
+        "entity_name": "注意-两线缠绕-需分开测试",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732338,
+        "entity_name": "注意-静电干扰-正常现象",
+        "source_chunk_id": "470751309690732198",
+        "context": "## 测量非接触交流电压\n\n\n警告: 为了防止电击，请在使用前，确保正确使用此非接触交流电压测电笔。\n\n1. 让其探头靠近或插入火线的输出插座孔时。\n\n2. 如果火线带有220V交流电输出，指示灯就会被点亮。\n\n注意: 如果是零线和火线缠绕在一起时，此时测试要将两线分开，来进行火线与零线的区分。\n\n注意: 此非接触交流电压测电笔设计为高度灵敏探测.当遇到静电或其它能带电体时，可能指示灯也会亮起或瞬"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732339,
+        "entity_name": "二极管测试",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732340,
+        "entity_name": "短路蜂鸣测试",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732341,
+        "entity_name": "电池测试",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732342,
+        "entity_name": "DCA电压跌路测试",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732343,
+        "entity_name": "显示",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732344,
+        "entity_name": "超量程提示",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732345,
+        "entity_name": "极性",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732346,
+        "entity_name": "测量率",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732347,
+        "entity_name": "低电池提示",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732348,
+        "entity_name": "电池",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732349,
+        "entity_name": "保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732350,
+        "entity_name": "9V电池",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732351,
+        "entity_name": "快速熔断保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732352,
+        "entity_name": "mA量程保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732353,
+        "entity_name": "µA量程保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732354,
+        "entity_name": "0.2A/250V保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732355,
+        "entity_name": "10A/250V保险丝",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732356,
+        "entity_name": "操作环境",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732357,
+        "entity_name": "储存温度",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732358,
+        "entity_name": "相对湿度",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732359,
+        "entity_name": "海拔限制",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732360,
+        "entity_name": "重量",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732361,
+        "entity_name": "尺寸",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732362,
+        "entity_name": "安全认证",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732363,
+        "entity_name": "污染级别",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732364,
+        "entity_name": "测试电流最大值1mA",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732365,
+        "entity_name": "开路电压2.8V",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732366,
+        "entity_name": "电阻小于30Ω",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732367,
+        "entity_name": "电池电压不足",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732368,
+        "entity_name": "输入阻抗>1MΩ",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732369,
+        "entity_name": "交流电压频宽45Hz～450H",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732370,
+        "entity_name": "200mV",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732371,
+        "entity_name": "3½数位",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732372,
+        "entity_name": "2000位液晶显示",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732373,
+        "entity_name": "1.1英寸数位",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732374,
+        "entity_name": "以“1”表示",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732375,
+        "entity_name": "自动极性",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732376,
+        "entity_name": "负极显示(-)",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732377,
+        "entity_name": "每秒2次",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732378,
+        "entity_name": "BAT符号",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732379,
+        "entity_name": "NEDA 1604",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732380,
+        "entity_name": "32°F～122°F",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732381,
+        "entity_name": "0°C～50°C",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732382,
+        "entity_name": "-4°F～140°F",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732383,
+        "entity_name": "-20°C～60°C",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732384,
+        "entity_name": "<70%操作",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732385,
+        "entity_name": "<80%储存",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732386,
+        "entity_name": "7000英尺",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732387,
+        "entity_name": "2000米",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732388,
+        "entity_name": "255g",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732389,
+        "entity_name": "150mm x 70mm x ",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732390,
+        "entity_name": "过电压类别II",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732391,
+        "entity_name": "污染级别2",
+        "source_chunk_id": "470751309690732193",
+        "context": "## 技术指标说明\n\n\n二极管测试 测试电流最大值1mA, 开路电压 2.8V DC典型值\n\n短路蜂鸣测试 若电阻小于30时产生蜂鸣\n\n电池测试电流 9V (6mA)；1.5V (100mA)\n\n输入阻抗 >1MΩ\n\n交流电压频宽 45Hz～450Hz\n\nDCA电压跌路测试 200mV\n\n显示 3 ½ 数位，2000位液晶显示，1.1”数位\n\n超量程提示 以“1”表示\n\n极性 自动(正极无显示);"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732392,
+        "entity_name": "直流电压测量",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732393,
+        "entity_name": "警告-测量时-防电压损坏",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732394,
+        "entity_name": "功能转盘",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732395,
+        "entity_name": "V DC",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732396,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732397,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732398,
+        "entity_name": "负极COM端口",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732399,
+        "entity_name": "正极V端口",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732400,
+        "entity_name": "被测物",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732401,
+        "entity_name": "显示屏",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732402,
+        "entity_name": "步骤1-置于V DC位置",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732403,
+        "entity_name": "步骤2-插入表笔",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732404,
+        "entity_name": "步骤3-接触被测物",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732405,
+        "entity_name": "步骤4-读取电压值",
+        "source_chunk_id": "470751309690732199",
+        "context": "## 直流电压测量\n\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n1. 将功能转盘置于V DC的位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极V端口。\n\n3. 将表笔尖端接触被测物,确保极性正确(红色连正极,黑色连负极)。\n\n4. 显示屏上读取电压值。显示屏显示了精确的小数点，数值。若极性颠倒，数值前将显示负号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732406,
+        "entity_name": "交流电压测量",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732407,
+        "entity_name": "警告-交流电压测量-谨防触电",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732408,
+        "entity_name": "240V用具插座",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732409,
+        "entity_name": "表笔",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732410,
+        "entity_name": "功能转盘",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732411,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732412,
+        "entity_name": "V端口",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732413,
+        "entity_name": "显示屏",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732414,
+        "entity_name": "步骤1-置于V AC位置",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732415,
+        "entity_name": "步骤2-插入表笔",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732416,
+        "entity_name": "步骤3-接触被测物",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732417,
+        "entity_name": "步骤4-读取电压值",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732418,
+        "entity_name": "步骤5-重调档位",
+        "source_chunk_id": "470751309690732200",
+        "context": "## 交流电压测量\n\n\n警告：谨防触电。\n\n若表笔长度不够不能接触到某些240V用具插座的带电部位，则可能出现插座有电而读到的数值却为0的情况。因此若无电压显示，应检查表笔是否接触到了插座内的金属接口。\n\n注意：正打开或关闭电源时不要进行此项测量，瞬间的强大电压将损坏仪表。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/84c37b"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732419,
+        "entity_name": "直流电流测量",
+        "source_chunk_id": "470751309690732202",
+        "context": "## 直流电流测量-2- 2\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/950918b0a12b239de83d45093fa5e6258bfa3d33848f927ecf0993f3210bf3d9.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732420,
+        "entity_name": "步骤1-选择量程",
+        "source_chunk_id": "470751309690732202",
+        "context": "## 直流电流测量-2- 2\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/950918b0a12b239de83d45093fa5e6258bfa3d33848f927ecf0993f3210bf3d9.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732421,
+        "entity_name": "步骤2-连接表笔",
+        "source_chunk_id": "470751309690732202",
+        "context": "## 直流电流测量-2- 2\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/950918b0a12b239de83d45093fa5e6258bfa3d33848f927ecf0993f3210bf3d9.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732422,
+        "entity_name": "步骤3-读取数值",
+        "source_chunk_id": "470751309690732202",
+        "context": "## 直流电流测量-2- 2\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/950918b0a12b239de83d45093fa5e6258bfa3d33848f927ecf0993f3210bf3d9.jpg)"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732423,
+        "entity_name": "直流电流测量",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732424,
+        "entity_name": "警告-10A测量-时间不超过3",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732425,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732426,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732427,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732428,
+        "entity_name": "mA端口",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732429,
+        "entity_name": "10A端口",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732430,
+        "entity_name": "功能转盘",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732431,
+        "entity_name": "显示屏",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732432,
+        "entity_name": "步骤1-插入黑色表笔",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732433,
+        "entity_name": "步骤2-选择DC mA档位",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732434,
+        "entity_name": "步骤3-选择10A档位",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732435,
+        "entity_name": "步骤4-断开电源并打开绝缘层",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732436,
+        "entity_name": "步骤5-连接表笔至电路",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732437,
+        "entity_name": "步骤6-接通电源",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732438,
+        "entity_name": "步骤7-读取读数",
+        "source_chunk_id": "470751309690732201",
+        "context": "## 直流电流测量-1- 1\n\n注意：在10A情况下测量时间不能超过30秒，否则将可能损坏仪表或表笔。\n\n![图片描述](http://localhost:9000/knowledge-base-v2/万用表的使用/8eb1e59b1e3f5e200f6d947da47dcd767fe061b91e72b1ba5325869677dcdad2.jpg)\n\n1. 将黑色表笔插入负极COM端口。\n\n2"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732439,
+        "entity_name": "二极管测试",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732440,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732441,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732442,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732443,
+        "entity_name": "V端口",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732444,
+        "entity_name": "功能转盘",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732445,
+        "entity_name": "二极管",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732446,
+        "entity_name": "步骤1-插入表笔",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732447,
+        "entity_name": "步骤2-旋转功能转盘",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732448,
+        "entity_name": "步骤3-接触二极管",
+        "source_chunk_id": "470751309690732205",
+        "context": "## 二极管测试\n\n\n1. 将黑色表笔插入负极COM 端口，红色表笔插入正极V端口。\n\n2. 将功能转盘置于 位置。\n\n3. 把表笔与二极管相接触，正向电压将显示400 至 700mV.反向电压显示“ 1”符号.短路时将显示接近 0V，开路时会在两种极性上显示“1”符号。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732449,
+        "entity_name": "电阻测量",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732450,
+        "entity_name": "警告-测量前-断电放电",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732451,
+        "entity_name": "功能转盘",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732452,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732453,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732454,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732455,
+        "entity_name": "Ω端口",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732456,
+        "entity_name": "被测电路",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732457,
+        "entity_name": "显示屏",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732458,
+        "entity_name": "步骤1-置于最高电阻档",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732459,
+        "entity_name": "步骤2-插入表笔",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732460,
+        "entity_name": "步骤3-接触被测元件",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732461,
+        "entity_name": "步骤4-读取并调档",
+        "source_chunk_id": "470751309690732203",
+        "context": "## 电阻测量\n\n\n警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。\n\n1. 将功能转盘置于最高电阻Ω位置.\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口\n\n3. 把表笔接触被测电路或元件。测试时最好断开电路的一端，以使剩余的电路不会干扰被测电阻数值。\n\n4. 读取显示屏上读数，然后将功能转盘调至最低电阻Ω档位，通常大于实际电阻或预测电阻.读数由精确的小数点"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732462,
+        "entity_name": "短路蜂鸣测试",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732463,
+        "entity_name": "警告-测试时-防触电",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732464,
+        "entity_name": "功能键转盘",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732465,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732466,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732467,
+        "entity_name": "负极COM端口",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732468,
+        "entity_name": "正极Ω端口",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732469,
+        "entity_name": "被测物体",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732470,
+        "entity_name": "电阻小于30Ω",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732471,
+        "entity_name": "蜂鸣",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732472,
+        "entity_name": "1字符",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732473,
+        "entity_name": "步骤1-转至位置",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732474,
+        "entity_name": "步骤2-插入表笔",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732475,
+        "entity_name": "步骤3-接触被测物",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732476,
+        "entity_name": "步骤4-检测结果",
+        "source_chunk_id": "470751309690732204",
+        "context": "## 短路蜂鸣测试\n\n\n警告：请不要在接通电源的情况下进行在线短路蜂鸣测试以免触电。\n\n1. 将功能键转盘置于 位置。\n\n2. 将黑色表笔插入负极COM端口，红色表笔插入正极Ω端口。\n\n3. 把表笔与被测物体相接触。\n\n4. 当电阻小于30时Ω，仪表会发出蜂鸣.如果是开路，显示屏将显示“1”字符。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732477,
+        "entity_name": "更换电池",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732478,
+        "entity_name": "警告-更换电池前-防触电",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732479,
+        "entity_name": "警告-安装电池后盖前-防触电",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732480,
+        "entity_name": "BAT符号",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732481,
+        "entity_name": "电池后盖",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732482,
+        "entity_name": "步骤1-检查BAT符号",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732483,
+        "entity_name": "步骤2-安装电池",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732484,
+        "entity_name": "步骤3-处理废电池",
+        "source_chunk_id": "470751309690732207",
+        "context": "## 更换电池\n\n\n警告：为防触电，打开电池后盖前后，请勿操作仪表并把表笔与电源断开。\n\n1. 当电池电压不足时，显示屏上会出现“BAT”符号，此时应更换电池。\n\n2. 按下面的步骤安装电池。\n\n3. 妥善处理废电池。\n\n警告: 为防触电,在电池后盖安装和固定之前，请勿操作仪表。"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732485,
+        "entity_name": "电池测试",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732486,
+        "entity_name": "黑色表笔",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732487,
+        "entity_name": "红色表笔",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732488,
+        "entity_name": "COM端口",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732489,
+        "entity_name": "V端口",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732490,
+        "entity_name": "功能选择键",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732491,
+        "entity_name": "1.5V电池档位",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732492,
+        "entity_name": "9V电池档位",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732493,
+        "entity_name": "显示屏",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732494,
+        "entity_name": "步骤1-插入表笔",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732495,
+        "entity_name": "步骤2-选择档位",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732496,
+        "entity_name": "步骤3-接触电极",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732497,
+        "entity_name": "步骤4-读取数值",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732498,
+        "entity_name": "良好",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732499,
+        "entity_name": "较弱",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732500,
+        "entity_name": "坏的",
+        "source_chunk_id": "470751309690732206",
+        "context": "## 电池测试\n\n\n1. 将黑色表笔插入负极COM端口，红色表笔插入正极V 端口。\n\n2. 使用功能选择键，选择1.5V 或 9V 电池档位。\n\n3. 将红色表笔接触电池正极，将黑色表笔接触电池负极。\n\n4. 在显示屏上读取数值。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>良好</td><td rowspan="
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732501,
+        "entity_name": "更换保险丝",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732502,
+        "entity_name": "警告-打开保险丝门前-防触电",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732503,
+        "entity_name": "螺丝刀",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732504,
+        "entity_name": "保险丝门",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732505,
+        "entity_name": "螺母",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732506,
+        "entity_name": "废旧保险丝",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732507,
+        "entity_name": "新保险丝",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732508,
+        "entity_name": "0.2A/250V",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732509,
+        "entity_name": "10A/250V",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732510,
+        "entity_name": "步骤1-断开表笔",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732511,
+        "entity_name": "步骤2-拧开螺母",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732512,
+        "entity_name": "步骤3-取出旧保险丝",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732513,
+        "entity_name": "步骤4-装入新保险丝",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732514,
+        "entity_name": "步骤5-确认型号",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732515,
+        "entity_name": "步骤6-盖回后盖",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      },
+      {
+        "item_name": "数字万用表",
+        "pk": 470751309690732516,
+        "entity_name": "警告-盖紧前-防触电",
+        "source_chunk_id": "470751309690732208",
+        "context": "## 更换保险丝\n\n\n警告:为防触电，在打开保险丝门之前，请把表笔和电源断开。\n\n1. 把表笔与仪表及其它被测物断开。\n\n2. 用螺丝刀拧开保险丝门上的螺母。\n\n3. 轻轻取出废旧的保险丝。\n\n4. 装入新的保险丝。\n\n5. 使用正确型号与数值的保险丝(0.2A/250V) 快速熔断保险丝用于200mA的量程，10A/250V 快速熔断保险丝用于10A的量程。\n\n6. 盖回后盖，拧紧螺钉。\n\n警告"
+      }
+    ]
+  }
+}

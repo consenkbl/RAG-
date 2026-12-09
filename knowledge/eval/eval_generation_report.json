@@ -1,0 +1,104 @@
+{
+  "total": 260,
+  "answerable": 225,
+  "unanswerable": 35,
+  "by_product": {
+    "RS-12": 130,
+    "Fluke": 130
+  },
+  "by_product_answerable": {
+    "RS-12_answerable": 112,
+    "Fluke_answerable": 113
+  },
+  "by_type": {
+    "spec": 57,
+    "procedure": 69,
+    "safety": 45,
+    "maintenance": 30,
+    "multi_hop": 24,
+    "feature_absent": 12,
+    "procedure_absent": 6,
+    "parameter_absent": 14,
+    "policy_absent": 3
+  },
+  "candidates": {
+    "rs12": 177,
+    "fluke": 132,
+    "unanswerable": 35
+  },
+  "unanswerable_keyword_hits": 3,
+  "type_deviation": {
+    "RS-12|spec": {
+      "target": 28,
+      "actual": 29
+    },
+    "RS-12|maintenance": {
+      "target": 17,
+      "actual": 16
+    },
+    "Fluke|procedure": {
+      "target": 34,
+      "actual": 35
+    },
+    "Fluke|maintenance": {
+      "target": 17,
+      "actual": 14
+    },
+    "Fluke|multi_hop": {
+      "target": 11,
+      "actual": 13
+    }
+  },
+  "section_coverage": {
+    "Fluke|第 11 页": 8,
+    "Fluke|第 12 页": 8,
+    "Fluke|第 13 页": 8,
+    "Fluke|第 14 页": 5,
+    "Fluke|第 15 页": 6,
+    "Fluke|第 16 页": 7,
+    "Fluke|第 17 页": 8,
+    "Fluke|第 18 页": 12,
+    "Fluke|第 19 页": 10,
+    "Fluke|第 20 页": 1,
+    "Fluke|第 21 页": 2,
+    "Fluke|第 22 页": 13,
+    "Fluke|第 24 页": 1,
+    "Fluke|第 26 页": 3,
+    "Fluke|第 27 页": 1,
+    "Fluke|第 5 页": 2,
+    "Fluke|第 6 页": 2,
+    "Fluke|第 7 页": 16,
+    "RS-12|## 二极管测试": 4,
+    "RS-12|## 交流电压测量": 4,
+    "RS-12|## 功能符号指示": 2,
+    "RS-12|## 安全手册": 6,
+    "RS-12|## 安全标识-1- 1": 6,
+    "RS-12|## 技术指标说明": 1,
+    "RS-12|## 数值保持按键HOLD": 3,
+    "RS-12|## 更换保险丝": 8,
+    "RS-12|## 更换电池": 7,
+    "RS-12|## 测量非接触交流电压": 5,
+    "RS-12|## 电池安装": 11,
+    "RS-12|## 电池测试": 1,
+    "RS-12|## 电阻测量": 5,
+    "RS-12|## 直流电压测量": 6,
+    "RS-12|## 直流电流测量-1- 1": 7,
+    "RS-12|## 短路蜂鸣测试": 6,
+    "RS-12|## 背光灯键（BACKLIGHT）": 5,
+    "RS-12|## 规格-1- 1": 10,
+    "RS-12|## 规格-2- 2": 8,
+    "RS-12|## 规格-3- 3": 4,
+    "RS-12|## 规格-4- 4": 3
+  },
+  "sections_below_3": {
+    "RS-12|## 技术指标说明": 1,
+    "RS-12|## 功能符号指示": 2,
+    "RS-12|## 电池测试": 1,
+    "Fluke|第 27 页": 1,
+    "Fluke|第 5 页": 2,
+    "Fluke|第 21 页": 2,
+    "Fluke|第 6 页": 2,
+    "Fluke|第 24 页": 1,
+    "Fluke|第 20 页": 1
+  }
+}

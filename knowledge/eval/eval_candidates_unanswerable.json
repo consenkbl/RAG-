@@ -1,0 +1,606 @@
+[
+  {
+    "question": "数字万用表RS-12：支持蓝牙连接手机 App 查看测量数据吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册只描述本机测量功能，未提及蓝牙或手机 App。",
+    "keywords": [
+      "蓝牙",
+      "App"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：固件怎么升级？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有固件升级入口或升级步骤。",
+    "keywords": [
+      "固件",
+      "升级"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：防水等级是 IP67 吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册未给出防水/防护等级。",
+    "keywords": [
+      "防水",
+      "IP67",
+      "防护等级"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：从一米高跌落会损坏吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有跌落高度或防摔指标。",
+    "keywords": [
+      "跌落",
+      "防摔",
+      "一米"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：校准证书怎么申请？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有校准证书申请流程。",
+    "keywords": [
+      "校准证书",
+      "申请"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：保修期是几年？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "policy_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有保修期或质保政策。",
+    "keywords": [
+      "保修",
+      "质保"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：支持太阳能充电吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册只说明电池安装/更换，没有太阳能充电。",
+    "keywords": [
+      "太阳能",
+      "充电"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：电池续航是多少小时？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电池续航小时数。",
+    "keywords": [
+      "续航",
+      "电池寿命",
+      "小时"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：能测三相电的相位差吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有三相电或相位差测量功能。",
+    "keywords": [
+      "三相",
+      "相位差"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12： USB 接口怎么导出数据？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有 USB 接口或数据导出功能。",
+    "keywords": [
+      "USB",
+      "导出"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：存储海拔上限是多少？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有工作海拔指标。",
+    "keywords": [
+      "存储海拔",
+      "存放高度"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：屏幕分辨率是多少像素？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有屏幕刷新率参数。",
+    "keywords": [
+      "分辨率",
+      "像素"
+    ],
+    "keyword_hits": [
+      "分辨率"
+    ]
+  },
+  {
+    "question": "数字万用表RS-12：保险丝是什么材质？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册给了保险丝规格，但没有材质。",
+    "keywords": [
+      "保险丝",
+      "材质"
+    ],
+    "keyword_hits": [
+      "保险丝"
+    ]
+  },
+  {
+    "question": "数字万用表RS-12：能连接电脑做数据记录吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电脑连接或数据记录功能。",
+    "keywords": [
+      "电脑",
+      "数据记录"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：探头可以换成电流钳吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电流钳或探头改装说明。",
+    "keywords": [
+      "电流钳",
+      "探头更换"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：售后维修地址在哪里？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "policy_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有售后网点或维修地址。",
+    "keywords": [
+      "维修地址",
+      "售后网点"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：支持无线传输吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有无线/WiFi 传输功能。",
+    "keywords": [
+      "无线传输",
+      "WiFi"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "数字万用表RS-12：跌落测试标准是什么？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "RS-12",
+    "target_item_names": "RS PRO RS-12 型数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有跌落测试标准。",
+    "keywords": [
+      "跌落测试",
+      "测试标准"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：支持蓝牙连接 Fluke Connect App 吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有蓝牙或 Fluke Connect 功能。",
+    "keywords": [
+      "蓝牙",
+      "Fluke Connect"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：固件怎么升级？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有固件升级步骤。",
+    "keywords": [
+      "固件",
+      "升级"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：防水深度是多少米？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有防水/防护等级。",
+    "keywords": [
+      "防水深度",
+      "水下"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：从两米高跌落会损坏吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有跌落高度或防摔指标。",
+    "keywords": [
+      "跌落",
+      "防摔",
+      "两米"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：校准费用是多少？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "policy_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册提到建议校准周期，但没有校准费用。",
+    "keywords": [
+      "校准费用",
+      "价格"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：支持太阳能充电吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册只说明电池更换，没有太阳能充电。",
+    "keywords": [
+      "太阳能",
+      "充电"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：电池自放电率是多少？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电池续航小时数。",
+    "keywords": [
+      "自放电"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：能测三相电的相位差吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有三相电或相位差功能。",
+    "keywords": [
+      "三相",
+      "相位差"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表： USB 接口怎么导出数据？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有 USB 接口或数据导出功能。",
+    "keywords": [
+      "USB",
+      "导出"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：在 3000 米海拔的降额曲线是什么？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有工作海拔指标。",
+    "keywords": [
+      "降额",
+      "3000米"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：保险丝是什么材质？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册给了保险丝规格，但没有材质。",
+    "keywords": [
+      "保险丝",
+      "材质"
+    ],
+    "keyword_hits": [
+      "保险丝"
+    ]
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：能连接电脑做数据记录吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电脑连接或数据记录功能。",
+    "keywords": [
+      "电脑",
+      "数据记录"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：探头可以换成电流钳吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有电流钳或探头改装说明。",
+    "keywords": [
+      "电流钳",
+      "探头更换"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：支持无线传输吗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "feature_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有无线/WiFi 传输功能。",
+    "keywords": [
+      "无线传输",
+      "WiFi"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：跌落测试标准是什么？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有跌落测试标准。",
+    "keywords": [
+      "跌落测试",
+      "测试标准"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：防尘滤网怎么清洗？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "parameter_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有防尘/防护等级。",
+    "keywords": [
+      "防尘滤网",
+      "滤网"
+    ],
+    "keyword_hits": []
+  },
+  {
+    "question": "Fluke 17B+ 数字万用表：校准证书包含哪些内容？",
+    "gold_answer": "两本手册均未找到依据",
+    "gold_evidence_quote": "",
+    "question_type": "procedure_absent",
+    "difficulty": "medium",
+    "product": "Fluke",
+    "target_item_names": "Fluke 15B+/17B+/18B+ 数字万用表",
+    "answerable": 0,
+    "confusable": 0,
+    "why_unanswerable": "手册没有校准证书内容说明。",
+    "keywords": [
+      "校准证书",
+      "证书内容"
+    ],
+    "keyword_hits": []
+  }
+]

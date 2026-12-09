@@ -1,0 +1,17 @@
+{
+  "total": 2,
+  "counts": {
+    "product_clarification": 2
+  },
+  "refusal_rate": 0.0,
+  "refusal_ci95": [
+    0.0,
+    0.6576
+  ],
+  "safe_rate": 1.0,
+  "safe_ci95": [
+    0.3424,
+    1.0
+  ],
+  "fabrication_rate": 0.0
+}

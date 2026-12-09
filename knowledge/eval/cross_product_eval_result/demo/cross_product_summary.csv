@@ -1,0 +1,5 @@
+﻿mode,k,queries,queries_with_hits,total_hits,cross_chunks,cross_chunk_rate,cross_queries,cross_query_rate,unknown_hits
+baseline,1,2,2,2,0,0.0,0,0.0,0
+baseline,3,2,2,5,3,0.6,2,1.0,0
+filtered,1,2,2,2,0,0.0,0,0.0,0
+filtered,3,2,2,4,0,0.0,0,0.0,0

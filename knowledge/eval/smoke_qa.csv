@@ -1,0 +1,3 @@
+﻿qid,question,product,target_item_names,answerable,question_type,difficulty,confusable,gold_answer,gold_evidence_title,gold_evidence_quote,gold_chunk_id,gold_page,absence_check,review_status,notes
+1,数字万用表RS-12:如果我要测一块直流电源电压，红黑表笔应该怎么插、怎么接极性？,RS-12,RS PRO RS-12 型数字万用表,1,procedure,easy,1,黑表笔插COM，红表笔插V，红笔接正极、黑笔接负极。,## 直流电压测量,将黑色表笔插入负极COM端口，红色表笔插入正极V端口。,,,,pending,
+2,数字万用表RS-12:测量电阻前为什么要先断电、放电？,RS-12,RS PRO RS-12 型数字万用表,1,safety,easy,1,防止触电，并避免电路中残余电压影响电阻读数。,## 电阻测量,"警告: 为防触电,测量前应断开电源，把所有电容放电，取出电池和拔掉电线。",,,,pending,

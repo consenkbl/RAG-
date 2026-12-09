@@ -1,0 +1,2 @@
+﻿user_input,retrieved_contexts,response,reference,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness
+数字万用表RS-12: 我想判断家里 9V 和 1.5V 电池还能不能用，RS-12 的读数到多少算好、弱或者坏？,[],我不确定您指的是哪款产品。您是在询问以下产品吗：数字万用表RS-12？,9V 电池：大于 8.2V 为良好，7.2V 到 8.2V 为较弱，小于 7.2V 为坏的。1.5V 电池：大于 1.35V 为良好，1.22V 到 1.35V 为较弱，小于 1.22V 为坏的。,0.0,0.0,0.0,0.0,0.12034942825196596
