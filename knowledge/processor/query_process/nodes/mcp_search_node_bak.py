@@ -1,6 +1,7 @@
 import asyncio
 import json
 import logging
+import os
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -87,8 +88,8 @@ class McpSearchNode(BaseNode):
         try:
             # 2. 建立mcp连接
             await mcp_client.connect()
-            BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-            API_KEY = "REDACTED_LEAKED_KEY"
+            BASE_URL = os.getenv("OPENAI_API_BASE", "https://dashscope.aliyuncs.com/compatible-mode/v1")
+            API_KEY = os.getenv("OPENAI_API_KEY")
             MODEL_NAME = "qwen3-max"
 
             model_client = AsyncOpenAI(base_url=BASE_URL, api_key=API_KEY)
